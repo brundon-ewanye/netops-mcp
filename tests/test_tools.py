@@ -1,4 +1,5 @@
 import pytest
+
 from server import mcp_server as t
 
 

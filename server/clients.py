@@ -1,6 +1,7 @@
 """Clients HTTP en lecture seule vers BIG-IP et EfficientIP.
 Configuration par variables d'environnement : aucun secret dans le code."""
 import os
+
 import requests
 
 TIMEOUT = 5

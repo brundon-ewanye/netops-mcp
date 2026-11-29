@@ -2,6 +2,7 @@
 Données fictives, uniquement pour tester."""
 import base64
 import ipaddress
+
 from starlette.applications import Starlette
 from starlette.responses import JSONResponse, Response
 from starlette.routing import Route
@@ -23,7 +24,7 @@ def _ok(request) -> bool:
         return False
     try:
         u, _, p = base64.b64decode(h[6:]).decode().partition(":")
-    except Exception:
+    except ValueError:
         return False
     return (u, p) == (USER, PASSWORD)
 

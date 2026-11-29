@@ -1,6 +1,7 @@
 """Fausse API BIG-IP (F5) inspirée de l'iControl REST : /mgmt/tm/ltm/...
 Sert uniquement à tester sans matériel. Données fictives."""
 import base64
+
 from starlette.applications import Starlette
 from starlette.responses import JSONResponse
 from starlette.routing import Route
@@ -25,7 +26,7 @@ def _authorized(request) -> bool:
         return False
     try:
         user, _, pwd = base64.b64decode(header[6:]).decode().partition(":")
-    except Exception:
+    except ValueError:
         return False
     return user == USER and pwd == PASSWORD
 
