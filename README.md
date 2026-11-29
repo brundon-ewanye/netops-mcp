@@ -1,4 +1,5 @@
 # netops-mcp
+![CI](https://github.com/brundon-ewanye/netops-mcp/actions/workflows/ci.yml/badge.svg)
 
 Serveur MCP **en lecture seule** pour interroger une infrastructure réseau (load balancer BIG-IP, DDI EfficientIP) depuis une IA.
 Les équipements sont simulés par deux fausses API inspirées de l'iControl REST (F5) et de l'API SOLIDserver (EfficientIP).
